@@ -115,13 +115,13 @@ export const career = {
     { gate: '2023', yr: '2023–24', co: 'Tennovate', role: 'Data science intern', detail: 'Inventory system, stockouts down **3.7%**' },
     { gate: '2024', yr: '2024', co: 'AppSynergies', role: 'Data science intern, UK remote', detail: 'Engagement up **17.6%**, churn down **8%**' },
     { gate: '2024', yr: '2024', co: 'IIIT Delhi', role: 'Research intern', detail: 'The maths of optimising ML algorithms' },
-    { gate: '2024', yr: '2024–26', co: 'Benefi Global', role: 'Data scientist, US remote', detail: 'Owned the ML and LLMOps lifecycle' },
+    { gate: '2024', yr: '2024–26', co: 'Benefi Global', role: 'AI engineer, US remote', detail: 'Owned the ML and LLMOps lifecycle' },
     { gate: 'NOW', yr: 'Now', co: 'Your team?', role: 'AI builder, FDE, solutions', detail: 'Available **immediately**', now: true },
   ],
   feature: {
     title: 'Benefi Global',
     meta: [
-      'Data scientist, Oct 2024 to Oct 2026. A US crypto-donations platform for nonprofits, built pre-launch.',
+      'AI engineer, Oct 2024 to Nov 2026. A US crypto-donations platform for nonprofits, built pre-launch.',
       'I owned the full lifecycle: features, deployment, CI/CD, monitoring and model versioning. I also mentored juniors and handled outreach to nonprofit partners.',
     ],
     wins: [

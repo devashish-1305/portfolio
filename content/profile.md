@@ -22,7 +22,7 @@
 - Contact: devashish.dwivedi.13@gmail.com | linkedin.com/in/devashish-dwivedi | github.com/devashish-1305
 
 ## Experience
-### Data Scientist, Benefi Global (remote, Chicago, USA), Oct 2024 - Oct 2026
+### AI Engineer, Benefi Global (remote, Chicago, USA), Oct 2024 - Nov 2026
 A US crypto-donations platform for nonprofits, pre-launch during his time there. He owned the ML and LLMOps lifecycle across three production systems: feature engineering, deployment, CI/CD, monitoring, experiment tracking and model versioning.
 - Slippage forecasting: Random Forest across 5 blockchains (R2 0.61), served on FastAPI/AWS at 95ms p95, PSI drift monitoring triggering automated retraining. Cut slippage about 15%.
 - LLM content moderation: 6-category pipeline with prompt versioning, structured outputs, guardrails, LangSmith tracing and human-in-the-loop annotation queues.
